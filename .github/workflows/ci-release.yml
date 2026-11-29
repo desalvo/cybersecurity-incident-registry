@@ -130,7 +130,7 @@ jobs:
       # The Python regression suite executes Node-based IT/EN visual builders.
       # Provide the same reviewed versions used in the screenshot job.
       - name: Set up Node.js for visual-training regression tests
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
 
@@ -323,7 +323,7 @@ jobs:
             --require-real-screenshots
 
       - name: Set up Node.js to build the detailed visual training deck
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
 
