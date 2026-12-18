@@ -1,0 +1,14 @@
+[
+  {
+    "id": "CIR-01",
+    "title": "Reconcile current handoff with latest main, open PRs, CI and exact-source training assets.",
+    "status": "pending",
+    "evidence": []
+  },
+  {
+    "id": "CIR-02",
+    "title": "Preserve protected branch and independent security/release verification.",
+    "status": "pending",
+    "evidence": []
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "repository": "desalvo/cybersecurity-incident-registry",
+  "work_branch": "main",
+  "baseline_source_commit": "bbfa3f7bd00516933ecc1b6533bb7cf4b53f427d",
+  "status": "active",
+  "updated_at": "2026-12-18",
+  "last_agent": "ChatGPT",
+  "summary": "Existing main and protected PR workflow. Training release assets stay outside tracked source.",
+  "progress_percent": null,
+  "progress_basis": "Use repository release criteria; no new application qualification.",
+  "ci_status": "Not re-run by protocol-only migration; inspect exact source and current run(s).",
+  "evidence": [
+    "https://github.com/desalvo/cybersecurity-incident-registry/commit/bbfa3f7bd00516933ecc1b6533bb7cf4b53f427d"
+  ],
+  "detail_paths": [
+    "docs/HANDOFF.md",
+    "docs/DEVELOPMENT_HISTORY.md",
+    "docs/RELEASE.md"
+  ],
+  "library_backup_filename": "Cybersecurity-Incident-Registry-HANDOFF-GitHub.md"
+}
